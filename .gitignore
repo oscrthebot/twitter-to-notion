@@ -1,0 +1,6 @@
+node_modules/
+.env
+bookmarks.json
+error-screenshot.png
+logs.txt
+*.log
